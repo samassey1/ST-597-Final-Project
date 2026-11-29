@@ -1,0 +1,4 @@
+Model,Missing Crash IDs,Extra Crash IDs,Duplicate Crash IDs,Mismatched Folds,Mismatched Responses,Missing Predictions,Invalid Probabilities,Expected Configurations,Actual Configurations,Expected CV Fits,Actual CV Fits
+Random Forest,0,0,0,0,0,0,0,32,32,160,160
+XGBoost Stage 1,0,0,0,0,0,0,0,36,36,180,180
+XGBoost Stage 2,0,0,0,0,0,0,0,12,12,60,60
