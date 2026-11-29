@@ -1,0 +1,13 @@
+{
+    "model": "Elastic-Net Logistic Regression",
+    "best_parameters": {
+        "model__C": 0.1,
+        "model__class_weight": null,
+        "model__l1_ratio": 0
+    },
+    "mean_cv_average_precision": 0.10353494775467849,
+    "baseline_average_precision": 0.04090850348528574,
+    "cv_folds": 5,
+    "test_set_used": false,
+    "random_seed": 597
+}
