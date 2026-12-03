@@ -5,8 +5,8 @@
         "model__class_weight": null,
         "model__l1_ratio": 0
     },
-    "mean_cv_average_precision": 0.10353494775467849,
-    "baseline_average_precision": 0.04090850348528574,
+    "mean_cv_average_precision": 0.10347769012160182,
+    "baseline_average_precision": 0.04090850216998622,
     "cv_folds": 5,
     "test_set_used": false,
     "random_seed": 597
