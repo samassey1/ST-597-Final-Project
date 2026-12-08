@@ -1,0 +1,3 @@
+Model,Predictor_Count,Mean_CV_AP,SD_CV_AP
+Original Logistic Regression,16,0.10353494775467849,0.00723085006187065
+Feature-Selected Logistic Regression,12,0.10357724696417962,0.007759321237666238
